@@ -30,7 +30,7 @@ It serves as both a learning exercise and a reproducible starting point for more
    - **Annualized volatility**: **≈ 16.8%**
    - → Interpretation: This is a respectable compounded return with typical equity-market volatility. The period includes the post-COVID recovery, the 2022 bear market, multiple Fed hiking cycles, and a strong rebound in 2023–2025.
 
-2. **Visual highlights** (see `/plots` folder once you run the code)
+2. **Visual highlights**
 
    - Time series plot of index level + fitted linear trend
    - Daily return histogram & density (shows fat tails / non-normality)
